@@ -57,6 +57,8 @@
 .feature-card:nth-child(2) { animation-delay: 0.4s; }
 .feature-card:nth-child(3) { animation-delay: 0.5s; }
 .feature-card:nth-child(4) { animation-delay: 0.6s; }
+.feature-card:nth-child(5) { animation-delay: 0.7s; }
+.feature-card:nth-child(6) { animation-delay: 0.8s; }
 
 .feature-card:hover {
   background: rgba(255, 255, 255, 0.15);
@@ -104,6 +106,43 @@
 
 .cta-button:active {
   transform: translateY(-1px);
+}
+
+.quick-nav {
+  text-align: center;
+  margin-top: 40px;
+  animation: fadeInUp 0.8s ease-out 0.8s backwards;
+}
+
+.quick-nav p {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.quick-nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.quick-btn {
+  padding: 12px 25px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 25px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quick-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: white;
+  transform: translateY(-2px);
 }
 
 .footer-text {
@@ -166,5 +205,14 @@
   .cta-button {
     padding: 14px 40px;
     font-size: 1rem;
+  }
+
+  .quick-nav-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .quick-btn {
+    width: 100%;
   }
 }
